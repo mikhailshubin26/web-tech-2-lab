@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>собрать ланч — заедал</title>
+
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="assemble.css">
+</head>
+<body>
+  <div class="page-root">
+    <header class="site-header">
+      <div class="container header-inner">
+        <h1 class="logo">заедал — собрать ланч</h1>
+        <nav class="main-nav" aria-label="Навигация">
+          <a href="index.html">главная</a>
+          <a id="active" href="assemble.html">собрать ланч</a>
+          <a href="#soups">супы</a>
+          <a href="#mains">главные блюда</a>
+          <a href="#drinks">напитки</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container main-content">
+      <section id="soups" class="dish-section">
+        <h2>Супы</h2>
+        <div class="dish-grid">
+          <div class="dish-card">
+            <img src="tom-yam.png?text=том-ям" alt="том ям">
+            <p class="dish-price">220 ₽</p>
+            <p class="dish-name">том ям</p>
+            <p class="dish-weight">350 мл</p>
+            <button class="add-btn">добавить</button>
+          </div>
+
+          <div class="dish-card">
+            <img src="mush-cream-soup.png?text=грибной-крем-суп" alt="грибной крем суп">
+            <p class="dish-price">240 ₽</p>
+            <p class="dish-name">крем-суп из грибов</p>
+            <p class="dish-weight">320 мл</p>
+            <button class="add-btn">добавить</button>
+          </div>
+
+          <div class="dish-card">
+            <img src="tomato-basil-soup.png?text=томатный-суп-с-базиликом" alt="томатный суп с базиликом">
+            <p class="dish-price">200 ₽</p>
+            <p class="dish-name">томатный суп с базиликом</p>
+            <p class="dish-weight">330 мл</p>
+            <button class="add-btn">добавить</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="mains" class="dish-section">
+        <h2>Главные блюда</h2>
+        <div class="dish-grid">
+          <div class="dish-card">
+            <img src="terri-rice.png?text=куриный-терияки-с-рисом-и-овощами" alt="куриный терияки с рисом и овощами">
+            <p class="dish-price">480 ₽</p>
+            <p class="dish-name">куриный терияки с рисом и овощами</p>
+            <p class="dish-weight">450 г</p>
+            <button class="add-btn">добавить</button>
+          </div>
+
+          <div class="dish-card">
+            <img src="file-o-fish.png?text=рыбное-филе" alt="Рыбное филе">
+            <p class="dish-price">520 ₽</p>
+            <p class="dish-name">рыбное филе с картофельным пюре</p>
+            <p class="dish-weight">420 г</p>
+            <button class="add-btn">добавить</button>
+          </div>
+
+          <div class="dish-card">
+            <img src="pasta.png?text=паста" alt="паста">
+            <p class="dish-price">450 ₽</p>
+            <p class="dish-name">паста с грибами и пармезаном</p>
+            <p class="dish-weight">400 г</p>
+            <button class="add-btn">добавить</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Напитки -->
+      <section id="drinks" class="dish-section">
+        <h2>Напитки</h2>
+        <div class="dish-grid">
+          <div class="dish-card">
+            <img src="orange-juice.png?text=апельсиновый-сок" alt="апельсиновый сок">
+            <p class="dish-price">120 ₽</p>
+            <p class="dish-name">свежевыжатый апельсиновый сок</p>
+            <p class="dish-weight">250 мл</p>
+            <button class="add-btn">добавить</button>
+          </div>
+
+          <div class="dish-card">
+            <img src="green-tea.png?text=зеленый-чай" alt="зеленый чай">
+            <p class="dish-price">90 ₽</p>
+            <p class="dish-name">чай зелёный</p>
+            <p class="dish-weight">300 мл</p>
+            <button class="add-btn">добавить</button>
+          </div>
+
+          <div class="dish-card">
+            <img src="coffee.png?text=американо" alt="американо">
+            <p class="dish-price">100 ₽</p>
+            <p class="dish-name">кофе американо</p>
+            <p class="dish-weight">200 мл</p>
+            <button class="add-btn">добавить</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contacts" class="site-footer">
+    <div class="container footer-inner">
+      <p>Контакты: <a href="tel:+74951234567">+7 (495) 123-45-67</a> · <a href="mailto:info@zaedal.ru">info@zaedal.ru</a></p>
+      <p>Адрес: Мясницкая ул., 1, Москва</p>
+      <p>© 2025 заедал — доставка бизнес-ланчей</p>
+    </div>
+  </footer>
+  </div>
+</body>
+</html>
